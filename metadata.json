@@ -1,0 +1,6 @@
+{
+  "name": "SeeDream 5.0 Pro Multimodal AI & Image Sandbox",
+  "description": "An interactive playground featuring SeeDream 5.0 Pro multimodal technology, specialized keyword prompt repositories, and advanced AI image generation/editing workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
